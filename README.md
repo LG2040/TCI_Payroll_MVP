@@ -1,4 +1,4 @@
-# CoralCrest TCI Payroll MVP
+# TCI Payroll MVP
 
 A single-file payroll prototype for Turks and Caicos employers. Open `index.html` (or the GitHub Pages link) in any modern browser. No server, no install; data stays in the browser and can be backed up from Settings.
 
@@ -26,5 +26,3 @@ A single-file payroll prototype for Turks and Caicos employers. Open `index.html
 | Income tax | None | |
 
 Demo data is fictional. Prototype only; not legal or tax advice.
-
-Copyright CoralCrest Consulting Limited. All rights reserved.
